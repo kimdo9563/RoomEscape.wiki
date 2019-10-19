@@ -1,3 +1,7 @@
+
+[1. 공략법](https://github.com/kimdo9563/RoomEscape/wiki/공략법)
+
+
 INTRO
 ===============
 
@@ -6,5 +10,3 @@ INTRO
   (또한, 2분 30초가량의 bgm이 모두 끝나도 자동으로 다시 재생되지 않습니다.)
 
 
-
-[1. 공략법](https://github.com/kimdo9563/RoomEscape/wiki/공략법)
